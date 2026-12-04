@@ -1,350 +1,146 @@
 <!DOCTYPE HTML>
 <html lang="en">
 	<head>
-		<title>Web Dev Projects | Sean Rathbun</title>
-		<meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Experience | Sean Rathbun</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Sean Rathbun’s experience leading and building security, compliance, and data platforms." />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/portfolio.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<link rel="icon" href="images/SR.png" sizes="16x16">		
-
+		<link rel="icon" href="images/SR.png" sizes="16x16" />
 	</head>
 	<body class="left-sidebar is-preload">
 		<div id="page-wrapper">
-
 			<div id="header">
 				<div class="inner">
-					<header>
-						<h1>Experience and Recent Projects</h1>
-					</header>
+					<header><h1>Experience and Recent Projects</h1></header>
 				</div>
-				<nav id="nav">
+				<nav id="nav" aria-label="Primary navigation">
 					<ul>
 						<li><a href="index.html">About Me</a></li>
-						<li>
-							<a href="experience.html">Experience</a>
-						</li>
-						<li>
-							<a href="https://docs.google.com/document/d/1KcIXYjDhJj2tlRqD2AkOai_A2VibaZbK3PNntZAlJzs/edit?usp=sharing" target="_blank" class="image fit">Resume</a>
-						</li>
+						<li><a href="experience.html" aria-current="page">Experience</a></li>
+						<li><a href="skills.html">Skills</a></li>
+						<li><a href="https://docs.google.com/document/d/1KcIXYjDhJj2tlRqD2AkOai_A2VibaZbK3PNntZAlJzs/edit?usp=sharing" target="_blank" rel="noopener">Resume</a></li>
 					</ul>
 				</nav>
 			</div>
 
 			<div class="wrapper style1">
-
 				<div class="container">
 					<div class="row gtr-200">
-						<div class="col-3 col-12-mobile sidebar" id="sidebar">
+						<aside class="col-3 col-12-mobile portfolio-sidebar" id="sidebar" aria-labelledby="project-navigation">
 							<hr class="first" />
-							<section class="sidebarStickyContact">
-								<header>
-									<h2><a>Projects</a></h2>
-								</header>
-								<br>
-								<div class="row gtr-50">
-									<div class="col-5">
-										<a href="#dataSecurity" class="image fit"><img src="images/data-security-thumbnail.png" alt="" style="border-radius: 10px;" /></a>
-									</div>
-									<div class="col-7">
-										<h4><a href="#dataSecurity">Data Security Compliance</a></h4>
-									</div>
-									<div class="col-5">
-										<a href="#mdrCompliance" class="image fit"><img src="images/mdr-compliance-thumbnail.png" alt="" style="border-radius: 10px;" /></a>
-									</div>
-									<div class="col-7">
-										<h4><a href="#mdrCompliance">MDR Compliance</a></h4>
-									</div>
-									<div class="col-5">
-										<a href="#webServerLogging" class="image fit"><img src="images/web-server-logging-thumbnail.png" alt="" style="border-radius: 10px;" /></a>
-									</div>
-									<div class="col-7">
-										<h4> <a href="#webServerLogging">Web Server Logging</a></h4>
-									</div>
-									<div class="col-5">
-										<a href="#databaseManagement" class="image fit"><img src="images/database-thumbnail.png" alt="" style="border-radius: 10px;" /></a>
-									</div>
-									<div class="col-7">
-										<h4> <a href="#databaseManagement">Data Platform Reliability and Performance</a></h4>
-									</div>
+							<nav aria-labelledby="project-navigation">
+								<h2 id="project-navigation">Projects</h2>
+								<ul class="project-links">
+									<li><a href="#dataSecurity"><img src="images/data-security-thumbnail.png" alt="" />Data Security Compliance</a></li>
+									<li><a href="#mdrCompliance"><img src="images/mdr-compliance-thumbnail.png" alt="" />MDR Compliance</a></li>
+									<li><a href="#webServerLogging"><img src="images/web-server-logging-thumbnail.png" alt="" />Web Server Logging</a></li>
+									<li><a href="#databaseManagement"><img src="images/database-thumbnail.png" alt="" />Data Platform Reliability</a></li>
+									<li><a href="#endpointEvidence">Endpoint Evidence Collection</a></li>
+									<li><a href="#cloudDelivery">Cloud Delivery and CI/CD</a></li>
+								</ul>
+							</nav>
+							<h2>Technologies</h2>
+							<ul class="portfolio-list">
+								<li>Azure, AWS, and Docker</li>
+								<li>Azure DevOps and Azure Pipelines</li>
+								<li>C# and ASP.NET MVC</li>
+								<li>PostgreSQL and MySQL</li>
+								<li>REST APIs, OAuth, and webhooks</li>
+								<li>Microsoft Purview and Splunk Cloud</li>
+							</ul>
+							<p><a class="portfolio-link" href="skills.html">See how I use these tools</a></p>
+							<h2>Other Projects</h2>
+							<ul class="portfolio-list">
+								<li>X.509 certificate and private key compliance</li>
+								<li>OPERA patch compliance</li>
+								<li>Unauthorized endpoint detection</li>
+								<li>VMware host encryption compliance</li>
+								<li>File share access compliance</li>
+								<li>Kerberoasting and unconstrained delegation detection</li>
+							</ul>
+							<p><a class="portfolio-link" href="projects.html">Browse earlier web projects</a></p>
+						</aside>
+
+						<main class="col-9 col-12-mobile imp-mobile portfolio-content" id="content">
+							<header class="experience-intro">
+								<h2>Professional Experience</h2>
+								<p>I bring 7+ years of experience building security, compliance, web, and data platforms. I work with customers, engineering teams, and operational stakeholders to turn requirements into production systems and support plans.</p>
+							</header>
+							<div class="role-history">
+								<div>
+									<h3>Pioneering Security Inc</h3>
+									<p><strong>Director of Product Delivery</strong> <span>Jul 2024 – Present</span></p>
+									<p><strong>Security Engineer and Software Developer</strong> <span>Sep 2020 – Jul 2024</span></p>
 								</div>
-								<br>
-								<br>
-								<h2><a>Technologies</a></h2>
-								<br>
-								<ul>
-									<li>C# & ASP.NET (MVC)</li>
-									<li>MySQL Database</li>
-									<li>RESTful API Integrations</li>
-									<li>OAuth Token based authentication</li>
-									<li>Webhook processing</li>
-									<li>Shell scripting</li>
-									<li>WMI</li>
-									<li>PowerShell</li>
-									<li>cURL</li>
-									<li>Postman</li>
-									<li>Scheduled tasks & cron</li>
-								</ul>
-								<br>
-								<br>
-								<h2><a>Integrations</a></h2>
-								<br>
-								<ul class="tech-list">
-									<li>
-										AWS Cloud
-										<ul>
-											<li>EC2 instances</li>
-											<li>S3 file transfer</li>
-										</ul>
-									</li>
-									<li>
-										Alibaba Cloud
-										<ul>
-											<li>ECS Instances</li>
-										</ul>
-									</li>
-									<li>Active Directory & LDAP</li>
-									<li>BigFix</li>
-									<li>CrowdStrike</li>
-									<li>
-										Microsoft
-										<ul>
-											<li>Azure Information Protection</li>
-											<li>Sensitivity labels</li>
-											<li>Intune endpoint management</li>
-											<li>Microsoft Fabric file transfer</li>
-										</ul>
-									</li>
-									<li>Netskope</li>
-									<li>1 Touch DLP</li>
-									<li>Palo Alto Cortex XDR</li>
-									<li>
-										ServiceNow
-										<ul>
-											<li>Endpoint and network integrations</li>
-											<li>User & group data</li>
-											<li>Ticketing and remediation workflows</li>
-											<li>Vulnerability tracking</li>
-											<li>End-of-life network hardware</li>
-										</ul>
-									</li>
-									<li>
-										Splunk Cloud
-										<ul>
-											<li>Endpoint & interface telemetry</li>
-											<li>Password rotation logs</li>
-											<li>Web server logs</li>
-											<li>USB event logs</li>
-										</ul>
-									</li>
-									<li>SFTP File Transfer</li>
-									<li>Delinia (Thycotic)</li>
-								</ul>
-								<br />
-								<br>
-								<h2><a>Other Projects</a></h2>
-								<br>
-								<ul>
-									<li>X.509 Certificate & Private Key Compliance</li>
-									<li>OPERA Patch Compliance</li>
-									<li>Unauthorized Endpoint Detection & Compliance</li>
-									<li>VmWare Host Encryption Compliance</li>
-									<li>File Share Acccess Compliance</li>
-									<li>Kerberoasting Detection and Compliance</li>
-									<li>Unconstrained Delegation Detection and Compliance</li>
-								</ul>
-								<br>
-								<footer>
-									<a href="mailto:seanfrathbun@gmail.com" class="button">Got Questions?</a>
-								</footer>
-							</section>
-						</div>
-						<div class="col-9 col-12-mobile imp-mobile" id="content">
-							<article id="main">
-								<header id="dataSecurity">
-									<h2>Data Security Compliance</h2>
-								</header>
-								<img src="images/data-security-2.png" alt="" style="border-radius: 10px;" class="image fit" />
-								<br />
-								<br />
-								<header>
-									<h3>Data Security Integration and Remediation | February 2024 - Present</h3>
-								</header>
-								<p>
-									As the Director of Product Delivery, I led a comprehensive data discovery project focused on integrating and leveraging
-									Azure Information Protection (AIP) file scan results. I worked directly with our customer to plan, build, and oversee the development of an integration that pulls in detailed
-									file-level data and identifies files requiring remediation by tagging sensitive information types detected by AIP, including Credit Card numbers and PII data.
-									Building on this foundation, I designed and implemented a remediation program that generates automated notifications and
-									tickets for end users to clean up files on their corporate endpoints. Additionally, I established a structured support process,
-									ensuring our support team could guide end users and property teams in effectively remediating files within scope.
-									I was actively involved throughout the project lifecycle, from initial integration development to implementing the remediation
-									workflow and defining the support processes that guarantee successful adoption and compliance.
-								</p>
-								<header>
-									<h3>Integrations</h3>
-								</header>
-								<ul>
-									<li>Microsoft Azure Information Protection - Pulling data directly from on-prem database servers.</li>
-									<li>C# - Data parsing and email notification program.</li>
-									<li>ServiceNow API integration - Created tickets to track and manage the remediation workflow. </li>
-									<li>Endpoint Security Compliance Tool - Generated reports and dashboards showing remediation progress</li>
-								</ul>
-								<header>
-									<h3>My contributions to this project</h3>
-								</header>
-								<ul>
-									<li>Conducted daily stand-up meetings with the customer to collaboratively develop the remediation plan and oversee the project lifecycle from initiation to completion.</li>
-									<li>
-										Developed PowerPoint and Visio presentations to effectively communicate project progress and milestones to leadership.
-										Additionally, these materials visually documented the full integration workflow, helping stakeholders quickly understand
-										the process and technical approach.
-									</li>
-									<li>
-										Collaborated with the customer to define the support process, develop comprehensive documentation and FAQs,
-										and train the support team to effectively guide end users through issue remediation.
-									</li>
-									<li>
-										During a three-week pilot, we identified over 11,000 files containing credit card numbers. Following the pilot,
-										all files were successfully remediated, with our support team actively assisting end users to ensure proper remediation and compliance.
-									</li>
+								<div>
+									<h3>KNAPP Connectors Inc</h3>
+									<p><strong>Junior Web Developer</strong> <span>Jul 2018 – Apr 2020</span></p>
+								</div>
+							</div>
+
+							<article class="case-study" id="dataSecurity">
+								<header><h2>Data Security Compliance</h2></header>
+								<img src="images/data-security-2.png" alt="" class="image fit project-image" />
+								<p>I consolidated a data discovery and remediation program using Microsoft Information Protection to scan files across 380+ servers and Microsoft Purview to scan SharePoint sites. The program remediated more than 100,000 exposed credit card numbers.</p>
+								<h3>My contributions</h3>
+								<ul class="portfolio-list">
+									<li>Automated evidence collection and built C# notification workflows and ServiceNow ticketing to guide users through remediation.</li>
+									<li>Established support processes and documentation, and lead a four-person team that helps users and property teams resolve findings.</li>
 								</ul>
 							</article>
-							<hr>
-							<article id="main">
-								<header id="mdrCompliance">
-									<h2>Managed Detection & Response Compliance</h2>
-								</header>
-								<img src="images/mdr-compliance-2.png" alt="" style="border-radius: 10px;" class="image fit" />
-								<br />
-								<br />
-								<header>
-									<h3>Franchise Managed Detection & Response Compliance and Support | May 2022 - Present</h3>
-								</header>
-								<p>
-									This project addresses the growing security challenges faced by enterprise organizations operating under franchise models by
-									standardizing endpoint protection across all properties. By implementing endpoint security, EDR, and a 24/7 MDR solution,
-									the initiative protects devices, guest data, and customer PII while reducing the risk of high-impact ransomware attacks.
-								</p>
-								<p>
-									The solution includes a compliance notification system and a ServiceNow API integration to collect proof of compliance at scale.
-									A dedicated support team works directly with franchise properties to ensure approved security controls are deployed consistently,
-									helping maintain compliance and strengthen the organization’s overall security posture.
-								</p>
-								<header>
-									<h3>Integrations</h3>
-								</header>
-								<ul>
-									<li>CrowdStrike API integration - Routine data ingestion to prove compliance per location as well as pulling in unmanaged devices to ensure all in-scope devices are protected.</li>
-									<li>ServiceNow API integration - Created tickets to track and manage the remediation workflow.</li>
-									<li>C# - Compliance checking and email notification program.</li>
-									<li>Microsoft SharePoint - Routine file transfers to SharePoint site for PowerBi creation.</li>
-									<li>SFTP File Transfer - Daily file transfers to track compliance for enterprise.</li>
-									<li>Endpoint Security Compliance Tool - Generated reports and dashboards showing remediation progress on a continent level.</li>
-								</ul>
-								<header>
-									<h3>My contributions to this project</h3>
-								</header>
-								<ul>
-									<li>Conducted daily stand-up meetings with the customer to collaboratively develop the remediation plan and oversee the project lifecycle from initiation to completion.</li>
-									<li>
-										Developed PowerPoint and Visio presentations to effectively communicate project progress and milestones to leadership.
-										Additionally, these materials visually documented the full integration workflow, helping stakeholders quickly understand
-										the process and technical approach.
-									</li>
-									<li>
-										Collaborated with the customer to define the support process, develop comprehensive documentation and FAQs,
-										and train the support team to effectively guide end users through issue remediation.
-									</li>
-									<li>
-										During a three-week pilot, we identified over 11,000 files containing credit card numbers. Following the pilot,
-										all files were successfully remediated, with our support team actively assisting end users to ensure proper remediation and compliance.
-									</li>
+
+							<article class="case-study" id="mdrCompliance">
+								<header><h2>Managed Detection and Response Compliance</h2></header>
+								<img src="images/mdr-compliance-2.png" alt="" class="image fit project-image" loading="lazy" />
+								<p>I led a franchise-wide managed detection and response (MDR) program that standardized endpoint protection and achieved 93.4% compliance across 7,470+ enterprise locations.</p>
+								<h3>My contributions</h3>
+								<ul class="portfolio-list">
+									<li>Designed automated evidence, remediation, and enforcement workflows using CrowdStrike data, C# compliance checks, and ServiceNow tickets.</li>
+									<li>Worked with leadership and support stakeholders to define reporting and follow-up. I lead a four-person team that sustains day-to-day operations.</li>
 								</ul>
 							</article>
-							<hr>
-							<article id="main">
-								<header id="webServerLogging">
-									<h2>Web Server Logging</h2>
-								</header>
-								<img src="images/web-server-logging-2.png" alt="" style="border-radius: 10px;" class="image fit" />
-								<br />
-								<br />
-								<header>
-									<h3>Splunk Web Server Logging and Compliance | November 2023 - Present</h3>
-								</header>
-								<p>
-									I led the design and implementation of an enterprise web server logging compliance initiative to ensure all hosts running
-									web servers centrally log both access and error events to Splunk. The solution automatically discovers active web servers
-									across Windows and Linux environments, validates that logging is functioning as expected, and measures compliance by
-									generating and verifying real log activity. Confirmed log data is ingested into a centralized database, enabling accurate
-									reporting and visibility into logging compliance across the enterprise.
-								</p>
-								<p>
-									This effort required close collaboration with multiple application and infrastructure teams to support a wide range of server
-									types and web technologies, including both property and above-property systems. I also partnered with the support organization
-									to establish operational processes for follow-up and remediation, ensuring application owners address gaps and maintain continuous
-									compliance with logging requirements.
-								</p>
-								<header>
-									<h3>Integrations</h3>
-								</header>
-								<ul>
-									<li>Shell scripting - Custom Splunk Technical Add-On (TA) to identify running web servers and their active listening ports. Local web server probing to intentionally generate access and error logs for validation</li>
-									<li>C# - Splunk log verification to confirm successful ingestion of generated log events</li>
-									<li>Compliance data ingestion into an internal database for reporting and metrics</li>
-									<li>PowerShell scripting - Windows host discovery scripts to detect active web servers locally.</li>
-									<li>Remote IIS probing to validate IIS access and error logs are correctly forwarded to Splunk.</li>
-									<li>Multi-platform support for both Linux and Windows web servers across diverse environments</li>
-									<li>Operational support workflows to track non-compliant systems and coordinate remediation with application owners.</li>
-								</ul>
-								<header>
-									<h3>My contributions to this project</h3>
-								</header>
-								<ul>
-									<li>Conducted daily stand-up meetings with the customer to collaboratively develop the remediation plan and oversee the project lifecycle.</li>
-									<li>
-										Developed PowerPoint and Visio presentations to effectively communicate project progress and milestones to leadership.
-										Additionally, these materials visually documented the full integration workflow, helping stakeholders quickly understand
-										the process and technical approach.
-									</li>
-									<li>
-										Collaborated with the customer to define the support process, develop comprehensive documentation and FAQs,
-										and train the support team to effectively guide end users through issue remediation.
-									</li>
-									<li>
-										Operational support workflows to track non-compliant systems and coordinate remediation with application owners.
-									</li>
+
+							<article class="case-study" id="webServerLogging">
+								<header><h2>Web Server Logging</h2></header>
+								<img src="images/web-server-logging-2.png" alt="" class="image fit project-image" loading="lazy" />
+								<p>I designed a compliance program for 6,000+ Windows and Linux hosts to verify that web-server access and error logs reached Splunk Cloud.</p>
+								<h3>My contributions</h3>
+								<ul class="portfolio-list">
+									<li>Combined automated discovery, PowerShell and shell scripting, and C# validation to confirm that expected log events were received.</li>
+									<li>Built reporting and partnered with application owners and support teams to track and resolve logging gaps.</li>
 								</ul>
 							</article>
-							<hr>
-							<article id="main">
-								<header id="databaseManagement">
-									<h2>Data Platform Reliability and Performance</h2>
-								</header>
-								<img src="images/database-monitoring.png" alt="" style="border-radius: 10px;" class="image fit" />
-								<br />
-								<br />
-								<p>
-									I lead ongoing efforts to ensure the reliability, scalability, and performance of our enterprise data platform,
-									which supports over 100 API integrations and programs which ingests over 100 million rows of data daily.
-									The platform sustains billions of read and write operations each day, requiring deliberate design, continuous monitoring,
-									and proactive optimization to maintain consistent performance at scale.
-								</p>
-								<p>
-									To address throughput and stability challenges, I re-architected data ingestion workflows by implementing controlled batch
-									and file chunking strategies, significantly reducing I/O contention and improving load predictability during high-volume
-									data processing. I also tuned MySQL database configurations and storage-level I/O parameters, along with other critical
-									global settings, to better align the database engine with real-world workload demands. In parallel, I established standards
-									and review practices to ensure application queries are efficient, non-blocking, and free of excessive locking behaviors that
-									could degrade concurrent operations. Collectively, these efforts have strengthened platform resiliency, improved responsiveness,
-									and positioned the data platform to scale reliably as usage and data volumes continue to grow.
-								</p>
+
+							<article class="case-study" id="databaseManagement">
+								<header><h2>Data Platform Reliability and Performance</h2></header>
+								<img src="images/database-monitoring.png" alt="" class="image fit project-image" loading="lazy" />
+								<p>I optimized a 2 TB MySQL environment that ingested hundreds of millions of records and used PostgreSQL for application data services.</p>
+								<h3>My contributions</h3>
+								<ul class="portfolio-list">
+									<li>Redesigned high-volume ingestion around controlled batches and file chunking to reduce I/O contention and make load more predictable.</li>
+									<li>Tuned MySQL settings and queries, and set review standards to reduce locking and improve performance under concurrent workloads.</li>
+								</ul>
 							</article>
-						</div>
+
+							<article class="case-study" id="endpointEvidence">
+								<header><h2>Endpoint Evidence Collection</h2></header>
+								<p>I built a low-impact scanning and evidence collection tool running on 240,000+ Windows hosts. I owned the workflow from encrypted collection on each host through database ingestion, compliance measurement, and reporting.</p>
+								<p>I also built 23+ API integrations across security, identity, cloud, and enterprise systems, automating data exchange, compliance workflows, and reporting across 415,000+ systems.</p>
+							</article>
+
+							<article class="case-study" id="cloudDelivery">
+								<header><h2>Cloud Delivery and CI/CD</h2></header>
+								<p>I built CI/CD pipelines with Azure DevOps and Azure Pipelines to deploy web pages and Dockerized front-end and back-end applications.</p>
+								<p>I connected application and security services across Azure and AWS using REST APIs, OAuth, webhooks, PowerShell, shell scripting, and scheduled automation.</p>
+							</article>
+						</main>
 					</div>
 				</div>
 			</div>
 			<div id="site-footer"></div>
-
 		</div>
 		<script src="assets/js/jquery.min.js"></script>
 		<script src="assets/js/jquery.dropotron.min.js"></script>
@@ -355,6 +151,5 @@
 		<script src="assets/js/util.js"></script>
 		<script src="assets/js/main.js"></script>
 		<script src="assets/js/footer.js"></script>
-
 	</body>
 </html>

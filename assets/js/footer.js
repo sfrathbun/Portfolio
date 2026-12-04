@@ -1,5 +1,8 @@
 fetch("shared/footer.html")
-    .then(res => res.text())
+    .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.text();
+    })
     .then(html => {
         document.getElementById("site-footer").innerHTML = html;
     })

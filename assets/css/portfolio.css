@@ -1,0 +1,138 @@
+.portfolio-content,
+.project-links,
+.portfolio-list {
+	font-size: 1rem;
+}
+
+.portfolio-content p {
+	text-align: left;
+}
+
+.portfolio-content,
+.portfolio-sidebar {
+	color: #4d4852;
+	font-weight: 400;
+	line-height: 1.65;
+}
+
+.portfolio-content h3 {
+	margin-bottom: 0.5rem;
+}
+
+.portfolio-link {
+	border-bottom: 1px solid currentColor;
+}
+
+.project-links {
+	list-style: none;
+	padding: 0;
+	margin: 1rem 0 2rem;
+}
+
+.project-links li {
+	margin: 0 0 0.75rem;
+	padding: 0;
+}
+
+.project-links a {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+	min-height: 2.75rem;
+	line-height: 1.35;
+}
+
+.project-links img {
+	flex: 0 0 auto;
+	width: 3.5rem;
+	height: 2.75rem;
+	object-fit: contain;
+	border-radius: 0.35rem;
+}
+
+.portfolio-list {
+	margin: 0.75rem 0 1.25rem;
+}
+
+.role-history {
+	display: grid;
+	gap: 1rem;
+	margin-bottom: 2.5rem;
+	padding: 1.25rem 1.5rem;
+	background: #f5f7f8;
+	border-radius: 0.5rem;
+}
+
+.role-history p {
+	display: flex;
+	flex-wrap: wrap;
+	column-gap: 1rem;
+	row-gap: 0.15rem;
+	margin: 0 0 0.35rem;
+}
+
+.role-history span {
+	color: #54515a;
+}
+
+.case-study {
+	margin: 0;
+	padding: 2.25rem 0;
+	border-top: 1px solid #e4e7e8;
+	scroll-margin-top: 1rem;
+}
+
+.case-study:last-child {
+	padding-bottom: 0;
+}
+
+.case-study h2 {
+	line-height: 1.15;
+}
+
+.project-image {
+	margin: 0.25rem 0 1.5rem;
+	border-radius: 0.5rem;
+}
+
+.skills-intro {
+	max-width: 48rem;
+}
+
+.skill-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+
+.skill-card {
+	margin: 0;
+	padding: 1.5rem;
+	border: 1px solid #e4e7e8;
+	border-radius: 0.5rem;
+	background: #f8f9fa;
+}
+
+.skill-card h3 {
+	font-size: 1.35rem;
+}
+
+.skill-card p:last-child {
+	margin-bottom: 0;
+}
+
+.skill-tools {
+	color: #54515a;
+	font-weight: 600;
+	line-height: 1.45;
+}
+
+@media screen and (max-width: 736px) {
+	.skill-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.skill-card {
+		padding: 1.25rem;
+	}
+}
