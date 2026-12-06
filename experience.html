@@ -21,6 +21,7 @@
 						<li><a href="index.html">About Me</a></li>
 						<li><a href="experience.html" aria-current="page">Experience</a></li>
 						<li><a href="skills.html">Skills</a></li>
+						<li><a href="ai-engineering.html">AI Engineering</a></li>
 						<li><a href="https://docs.google.com/document/d/1KcIXYjDhJj2tlRqD2AkOai_A2VibaZbK3PNntZAlJzs/edit?usp=sharing" target="_blank" rel="noopener">Resume</a></li>
 					</ul>
 				</nav>
@@ -46,12 +47,64 @@
 							<ul class="portfolio-list">
 								<li>Azure, AWS, and Docker</li>
 								<li>Azure DevOps and Azure Pipelines</li>
-								<li>C# and ASP.NET MVC</li>
+								<li>C#, .NET, and ASP.NET Core and MVC</li>
+								<li>React and TypeScript</li>
 								<li>PostgreSQL and MySQL</li>
 								<li>REST APIs, OAuth, and webhooks</li>
 								<li>Microsoft Purview and Splunk Cloud</li>
+								<li>PowerShell, shell scripting, and WMI</li>
+								<li>cURL and Postman</li>
+								<li>Windows scheduled tasks and Linux cron</li>
+								<li>Claude Code, Codex, Cursor, and GitHub Copilot</li>
 							</ul>
 							<p><a class="portfolio-link" href="skills.html">See how I use these tools</a></p>
+							<h2>Integrations</h2>
+							<ul class="portfolio-list tech-list">
+								<li>AWS
+									<ul>
+										<li>EC2 instances</li>
+										<li>S3 file transfers</li>
+									</ul>
+								</li>
+								<li>Alibaba Cloud
+									<ul>
+										<li>ECS instances</li>
+									</ul>
+								</li>
+								<li>Active Directory and LDAP</li>
+								<li>BigFix</li>
+								<li>CrowdStrike</li>
+								<li>Microsoft
+									<ul>
+										<li>Azure Information Protection</li>
+										<li>Sensitivity labels</li>
+										<li>Intune endpoint management</li>
+										<li>Microsoft Fabric file transfers</li>
+									</ul>
+								</li>
+								<li>Netskope</li>
+								<li>1 Touch DLP</li>
+								<li>Palo Alto Cortex XDR</li>
+								<li>ServiceNow
+									<ul>
+										<li>Endpoint and network integrations</li>
+										<li>User and group data</li>
+										<li>Ticketing and remediation workflows</li>
+										<li>Vulnerability tracking</li>
+										<li>End-of-life network hardware</li>
+									</ul>
+								</li>
+								<li>Splunk Cloud
+									<ul>
+										<li>Endpoint and interface telemetry</li>
+										<li>Password rotation logs</li>
+										<li>Web server logs</li>
+										<li>USB event logs</li>
+									</ul>
+								</li>
+								<li>SFTP file transfers</li>
+								<li>Delinea (Thycotic)</li>
+							</ul>
 							<h2>Other Projects</h2>
 							<ul class="portfolio-list">
 								<li>X.509 certificate and private key compliance</li>
@@ -68,7 +121,8 @@
 							<header class="experience-intro">
 								<h2>Professional Experience</h2>
 								<p>
-									I bring 7+ years of experience building security, compliance, web, and data platforms. I work with customers, engineering teams, and operational stakeholders to turn requirements into production systems.
+									I bring 7+ years of experience designing and building security, compliance, and data platforms. I work with customers, engineering teams, and operational stakeholders to turn requirements into production systems.
+									On each customer program, I run daily stand-ups with the customer, document the integration workflow in Visio/PowerBi and report progress to leadership, and set up the support process, documentation, and training that keep it running.
 									I also lead support teams to set priorities, improve workflows, and resolve issues so day-to-day operations run smoothly and compliance goals are met.
 								</p>
 							</header>
@@ -85,53 +139,85 @@
 							</div>
 
 							<article class="case-study" id="dataSecurity">
-								<header><h2>Data Security Compliance</h2></header>
+								<header>
+									<h2>Data Security Compliance</h2>
+									<p class="project-meta">Feb 2024 – present</p>
+								</header>
 								<img src="images/data-security-2.png" alt="" class="image fit project-image" />
-								<p>I consolidated a data discovery and remediation program using Microsoft Information Protection to scan files across 380+ servers and Microsoft Purview to scan SharePoint sites. The program remediated more than 100,000 exposed credit card numbers.</p>
-								<h3>My contributions</h3>
+								<p>I led a data discovery and remediation program that finds credit card numbers and other PII in files and guides the people who own those files to clean them up. I worked directly with the customer to plan the program, build the integration, and set up the remediation and support process.</p>
+								<h3>How it works</h3>
 								<ul class="portfolio-list">
-									<li>Automated evidence collection and built C# notification workflows and ServiceNow ticketing to guide users through remediation.</li>
-									<li>Established support processes and documentation, and lead a four-person team that helps users and property teams resolve findings.</li>
+									<li><strong>Discovery.</strong> Azure Information Protection scans files across 380+ servers, and Microsoft Purview scans SharePoint sites, tagging sensitive information types such as credit card numbers and PII.</li>
+									<li><strong>Integration.</strong> File-level scan results are pulled directly from the scanner's on-premises databases, and files that need remediation are flagged.</li>
+									<li><strong>Remediation.</strong> A C# program parses the results and notifies each user by email, and ServiceNow tickets track every remediation through to closure.</li>
+									<li><strong>Reporting.</strong> Reports and dashboards in our endpoint compliance platform show remediation progress.</li>
 								</ul>
+								<h3>My role</h3>
+								<ul class="portfolio-list">
+									<li>Planned the program with the customer and oversaw it from the first integration through the remediation workflow and support process.</li>
+									<li>Lead the four-person team that helps users and property teams resolve findings.</li>
+								</ul>
+								<p><strong>Outcome:</strong> A three-week pilot found more than 11,000 files containing credit card numbers, and all of them were remediated. The program has since remediated more than 100,000 exposed credit card numbers.</p>
 							</article>
 
 							<article class="case-study" id="mdrCompliance">
-								<header><h2>Managed Detection and Response Compliance</h2></header>
+								<header>
+									<h2>Managed Detection and Response Compliance</h2>
+									<p class="project-meta">May 2022 – present</p>
+								</header>
 								<img src="images/mdr-compliance-2.png" alt="" class="image fit project-image" loading="lazy" />
-								<p>I led a franchise-wide managed detection and response (MDR) program that standardized endpoint protection and achieved 93.4% compliance across 7,470+ enterprise locations.</p>
-								<h3>My contributions</h3>
+								<p>In a franchise model, every property manages its own devices, which makes consistent security hard to enforce. I led a franchise-wide program that standardizes endpoint protection across every property, with endpoint security, EDR, and a 24/7 managed detection and response (MDR) service, to protect devices, guest data, and customer PII and reduce the risk of ransomware.</p>
+								<h3>How it works</h3>
 								<ul class="portfolio-list">
-									<li>Designed automated evidence, remediation, and enforcement workflows using CrowdStrike data, C# compliance checks, and ServiceNow tickets.</li>
-									<li>Worked with leadership and support stakeholders to define reporting and follow-up. I lead a four-person team that sustains day-to-day operations.</li>
+									<li><strong>Coverage.</strong> A CrowdStrike API integration routinely ingests data to prove compliance for each location. It also pulls in unmanaged devices, so compliance is measured against every in-scope device, not just the ones already protected.</li>
+									<li><strong>Enforcement.</strong> A C# program checks compliance and sends notifications, and ServiceNow tickets track remediation and collect proof of compliance at scale.</li>
+									<li><strong>Reporting.</strong> Daily SFTP transfers and SharePoint file drops feed enterprise tracking and Power BI reports, and our endpoint compliance platform reports progress by continent.</li>
 								</ul>
+								<h3>My role</h3>
+								<ul class="portfolio-list">
+									<li>Designed the evidence, remediation, and enforcement workflows, and worked with leadership and support stakeholders to define reporting and follow-up.</li>
+									<li>Lead the four-person team that works with franchise properties to keep approved security controls deployed.</li>
+								</ul>
+								<p><strong>Outcome:</strong> 93.4% compliance across 7,470+ enterprise locations.</p>
 							</article>
 
 							<article class="case-study" id="webServerLogging">
-								<header><h2>Web Server Logging</h2></header>
+								<header>
+									<h2>Web Server Logging</h2>
+									<p class="project-meta">Nov 2023 – present</p>
+								</header>
 								<img src="images/web-server-logging-2.png" alt="" class="image fit project-image" loading="lazy" />
-								<p>I designed a compliance program for 6,000+ Windows and Linux hosts to verify that web-server access and error logs reached Splunk Cloud.</p>
-								<h3>My contributions</h3>
+								<p>I led the design and implementation of an enterprise compliance program that makes sure every host running a web server sends its access and error logs to Splunk Cloud. It covers 8,000+ Windows and Linux hosts across both property and above-property systems.</p>
+								<h3>How it works</h3>
 								<ul class="portfolio-list">
-									<li>Combined automated discovery, PowerShell and shell scripting, and C# validation to confirm that expected log events were received.</li>
-									<li>Built reporting and partnered with application owners and support teams to track and resolve logging gaps.</li>
+									<li><strong>Discovery.</strong> A custom Splunk Technical Add-on, written in shell, finds running web servers and their listening ports on Linux, and PowerShell scripts do the same on Windows.</li>
+									<li><strong>Verification with real traffic.</strong> Instead of trusting configuration, each web server is probed to generate real access and error events (locally, or remotely for IIS), and a C# program confirms those events arrived in Splunk. That proves logging works end to end.</li>
+									<li><strong>Reporting.</strong> Confirmed results go into an internal database for compliance reporting and metrics.</li>
+								</ul>
+								<h3>My role</h3>
+								<ul class="portfolio-list">
+									<li>Worked with application and infrastructure teams to support a wide range of server types and web technologies.</li>
+									<li>Set up follow-up and remediation workflows with the support organization so application owners close gaps and stay compliant.</li>
 								</ul>
 							</article>
 
 							<article class="case-study" id="databaseManagement">
 								<header><h2>Data Platform Reliability and Performance</h2></header>
 								<img src="images/database-monitoring.png" alt="" class="image fit project-image" loading="lazy" />
-								<p>I optimized a 2 TB MySQL environment that ingested hundreds of millions of records and used PostgreSQL for application data services.</p>
-								<h3>My contributions</h3>
+								<p>I lead the reliability, scalability, and performance of our enterprise data platform, a 2 TB MySQL environment that supports more than 100 API integrations and programs. It ingests over 100 million rows a day and handles billions of reads and writes daily. I also use PostgreSQL for application data services.</p>
+								<h3>My role</h3>
 								<ul class="portfolio-list">
-									<li>Redesigned high-volume ingestion around controlled batches and file chunking to reduce I/O contention and make load more predictable.</li>
-									<li>Tuned MySQL settings and queries, and set review standards to reduce locking and improve performance under concurrent workloads.</li>
+									<li>Re-architected data ingestion around controlled batches and file chunking, which reduced I/O contention and made load predictable during high-volume processing.</li>
+									<li>Tuned MySQL configuration, storage-level I/O parameters, and global settings to match real workload demands.</li>
+									<li>Set standards and review practices so application queries are efficient and non-blocking, without the excessive locking that slows concurrent operations.</li>
 								</ul>
+								<p><strong>Outcome:</strong> A more resilient and responsive platform, ready to scale as usage and data volumes grow.</p>
 							</article>
 
 							<article class="case-study" id="endpointEvidence">
 								<header><h2>Endpoint Evidence Collection</h2></header>
-								<p>I built a low-impact scanning and evidence collection tool running on 240,000+ Windows hosts. I owned the workflow from encrypted collection on each host through database ingestion, compliance measurement, and reporting.</p>
-								<p>I also built 23+ API integrations across security, identity, cloud, and enterprise systems, automating data exchange, compliance workflows, and reporting across 415,000+ systems.</p>
+								<p>I built a low-impact scanning and evidence collection agent, which runs on 240,000+ Windows hosts. I owned the workflow from encrypted collection on each host through database ingestion, compliance measurement, and reporting.</p>
+								<p>I also built 25+ API integrations across security, identity, cloud, and enterprise systems, automating data exchange, compliance workflows, and reporting across 435,000+ systems.</p>
 							</article>
 
 							<article class="case-study" id="cloudDelivery">

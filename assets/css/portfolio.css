@@ -90,6 +90,16 @@
 	line-height: 1.15;
 }
 
+.case-study strong {
+	font-weight: 600;
+}
+
+.case-study .project-meta {
+	margin: -0.5rem 0 1.5rem;
+	color: #54515a;
+	font-style: italic;
+}
+
 .project-image {
 	margin: 0.25rem 0 1.5rem;
 	border-radius: 0.5rem;
@@ -127,7 +137,200 @@
 	line-height: 1.45;
 }
 
+body.homepage #header header > p.hero-role {
+	font-size: 1.75em;
+	line-height: 1.3;
+}
+
+body.homepage #header header > p.hero-focus {
+	margin-top: 0.4em;
+	font-size: 1.1em;
+	opacity: 0.75;
+}
+
+.stat-band {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+	gap: 0.75rem;
+	list-style: none;
+	margin: 2rem 0 2.5rem;
+	padding: 0;
+}
+
+.stat-band li {
+	margin: 0;
+	padding: 1rem;
+	border: 1px solid #e4e7e8;
+	border-radius: 0.5rem;
+	background: #f8f9fa;
+	color: #4d4852;
+	font-size: 1rem;
+	line-height: 1.4;
+	text-align: left;
+}
+
+.stat-band strong {
+	display: block;
+	margin-bottom: 0.25rem;
+	color: #483949;
+	font-size: 1.5rem;
+	font-weight: 600;
+	line-height: 1.1;
+}
+
+.approach-list {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem 2rem;
+	list-style: none;
+	margin: 1.5rem 0 2.5rem;
+	padding: 0;
+}
+
+.approach-card {
+	margin-bottom: 1.25rem;
+}
+
+.approach-card .approach-list,
+.ai-section.skill-card .ai-practices {
+	margin-bottom: 0;
+}
+
+.approach-list li {
+	margin: 0;
+	padding: 0;
+}
+
+.approach-list strong,
+.ai-practices strong {
+	display: block;
+	color: #483949;
+	font-weight: 600;
+}
+
+.skill-card.is-wide {
+	grid-column: 1 / -1;
+}
+
+.ai-section {
+	margin: 0 0 2.5rem;
+}
+
+.ai-section > h3,
+.accent-heading,
+.skill-card h3 {
+	color: #df7366;
+	font-size: 1.35rem;
+	font-weight: 600;
+}
+
+.workflow {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+	gap: 0.75rem;
+	list-style: none;
+	counter-reset: step;
+	margin: 1rem 0 0;
+	padding: 0;
+}
+
+.workflow li {
+	counter-increment: step;
+	margin: 0;
+	padding: 1rem;
+	border: 1px solid #e4e7e8;
+	border-radius: 0.5rem;
+	background: #f8f9fa;
+	line-height: 1.45;
+}
+
+.workflow strong {
+	display: block;
+	margin-bottom: 0.35rem;
+	color: #483949;
+	font-size: 1.15rem;
+	font-weight: 600;
+}
+
+.workflow strong::before {
+	content: counter(step) ". ";
+}
+
+.cycle-diagram {
+	margin: 1.25rem 0 0;
+	padding: 1rem;
+	border: 1px solid #e4e7e8;
+	border-radius: 0.5rem;
+	background: #ffffff;
+	overflow-x: auto;
+}
+
+.cycle-diagram svg {
+	display: block;
+	width: 100%;
+	min-width: 640px;
+	height: auto;
+	font-family: inherit;
+}
+
+.cycle-note {
+	margin: 1rem 0 0;
+}
+
+.tool-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	list-style: none;
+	margin: 1rem 0 0;
+	padding: 0;
+}
+
+.tool-list li {
+	margin: 0;
+	padding: 0.35rem 0.9rem;
+	border: 1px solid #e4e7e8;
+	border-radius: 999px;
+	background: #f8f9fa;
+}
+
+.tool-list span {
+	color: #54515a;
+}
+
+.ai-practices {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.25rem 2rem;
+	list-style: none;
+	margin: 1.5rem 0;
+	padding: 0;
+}
+
+.ai-practices li {
+	margin: 0;
+	padding: 0;
+}
+
+.earlier-work {
+	margin-top: 2rem;
+	color: #54515a;
+}
+
 @media screen and (max-width: 736px) {
+	body.homepage #header header > p.hero-role {
+		font-size: 1.25em;
+	}
+
+	body.homepage #header header > p.hero-focus {
+		font-size: 0.95em;
+	}
+
+	.approach-list,
+	.ai-practices {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
 	.skill-grid {
 		grid-template-columns: minmax(0, 1fr);
 	}

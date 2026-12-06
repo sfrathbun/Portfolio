@@ -1,0 +1,189 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<head>
+		<title>AI Engineering | Sean Rathbun</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="How Sean Rathbun uses AI coding agents to plan, build, and review software, and how he helps teams adopt AI well." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/portfolio.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<link rel="icon" href="images/SR.png" sizes="16x16" />
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+			<div id="header">
+				<div class="inner">
+					<header><h1>AI Engineering</h1></header>
+				</div>
+				<nav id="nav" aria-label="Primary navigation">
+					<ul>
+						<li><a href="index.html">About Me</a></li>
+						<li><a href="experience.html">Experience</a></li>
+						<li><a href="skills.html">Skills</a></li>
+						<li><a href="ai-engineering.html" aria-current="page">AI Engineering</a></li>
+						<li><a href="https://docs.google.com/document/d/1KcIXYjDhJj2tlRqD2AkOai_A2VibaZbK3PNntZAlJzs/edit?usp=sharing" target="_blank" rel="noopener">Resume</a></li>
+					</ul>
+				</nav>
+			</div>
+
+			<main class="wrapper style1 portfolio-content">
+				<div class="container">
+					<header class="skills-intro">
+						<h2>How I build with AI</h2>
+						<p>I use AI coding agents throughout my work to plan, build, and review software. I treat agents like a capable team: they need clear direction, the right context, and independent checks on their work.</p>
+					</header>
+
+					<section class="ai-section">
+						<h3>My workflow</h3>
+						<ol class="workflow">
+							<li><strong>Plan</strong> An agent drafts the design and implementation plan from my requirements.</li>
+							<li><strong>Decide</strong> I settle the open decisions and trade-offs before any code is written.</li>
+							<li><strong>Build</strong> Agents implement the plan in small, focused changes.</li>
+							<li><strong>Review</strong> Fresh subagents that never saw the build run feature, code, and security reviews.</li>
+							<li><strong>Verify</strong> I test each change myself and record what was built and why.</li>
+						</ol>
+					</section>
+
+					<section class="ai-section">
+						<h3>Tools</h3>
+						<ul class="tool-list">
+							<li>Claude Code <span>(primary)</span></li>
+							<li>OpenAI Codex</li>
+							<li>Cursor</li>
+							<li>GitHub Copilot</li>
+						</ul>
+					</section>
+
+					<section class="ai-section skill-card">
+						<h3>Practices</h3>
+						<ul class="ai-practices">
+							<li><strong>Independent reviews.</strong> Reviews run in fresh subagents, not forks of the build session. A forked reviewer inherits the author's assumptions; a fresh one reads the work as it is.</li>
+							<li><strong>Project context agents can use.</strong> I organize Markdown handoff notes, architecture references, design documents, and working rules so every session starts with the conventions and decisions it needs.</li>
+							<li><strong>Reusable skills.</strong> I build custom skills for design reviews, feature reviews, and other repeatable workflows, each with clear requirements, constraints, and checks.</li>
+							<li><strong>Session management.</strong> I keep each session focused on one task, keep context lean, and hand off or split work before a session gets overloaded.</li>
+							<li><strong>Model and cost awareness.</strong> I match the model to the job, using the most capable models for design and hard problems and lighter ones for routine work, and I keep an eye on token usage.</li>
+							<li><strong>Precise prompting.</strong> I state the goal, the constraints, and what done looks like, so I get the result I need in fewer rounds.</li>
+						</ul>
+					</section>
+
+					<section class="ai-section skill-card">
+						<h3>My build and review lifecycle</h3>
+						<p>I set the requirements and make the decisions. Once I've approved a design, an orchestrator agent assigns the build to a senior developer agent, the only agent that edits code. When the developer agent's self-review and tests pass, four reviewers with fresh context check the change in parallel, each through one lens. The developer agent fixes, declines with a reason, or defers each finding, and each reviewer re-checks its own findings until it approves. After final checks (tests, a browser check of the pages touched, and updated docs), the orchestrator approves the work, and I give the final sign-off.</p>
+						<figure class="cycle-diagram">
+							<svg viewBox="0 0 900 550" role="img" aria-labelledby="cycle-title cycle-desc" xmlns="http://www.w3.org/2000/svg">
+								<title id="cycle-title">Build and review lifecycle</title>
+								<desc id="cycle-desc">I hand an approved design to Fable 5.2, the orchestrator, which assigns the build to Opus 5.5, the senior developer agent. After its self-review and tests, Opus 5.5 sends the change to four Opus 5.5 reviewers: security, efficiency and cleanliness, design conformance, and correctness and tests. Each finding is fixed, declined, or deferred, and fixes loop back until every reviewer approves. Final checks run tests, a browser check, and docs. Fable 5.2 then approves the work, and it comes to me for final sign-off.</desc>
+								<defs>
+									<marker id="arrow-dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#483949" /></marker>
+									<marker id="arrow-loop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9605a" /></marker>
+									<marker id="arrow-done" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f8273" /></marker>
+								</defs>
+
+								<!-- Me -->
+								<rect x="300" y="20" width="300" height="72" rx="10" fill="#ffffff" stroke="#483949" stroke-width="2" />
+								<text x="450" y="50" text-anchor="middle" fill="#483949" font-size="21" font-weight="600">Me</text>
+								<text x="450" y="75" text-anchor="middle" fill="#54515a" font-size="14">Requirements · decisions · final sign-off</text>
+
+								<!-- Me to orchestrator -->
+								<line x1="450" y1="92" x2="450" y2="136" stroke="#483949" stroke-width="2" marker-end="url(#arrow-dark)" />
+								<text x="462" y="119" fill="#54515a" font-size="14">Approved design</text>
+
+								<!-- Orchestrator -->
+								<rect x="300" y="140" width="300" height="72" rx="10" fill="#483949" />
+								<text x="450" y="170" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="600">Fable 5.2</text>
+								<text x="450" y="195" text-anchor="middle" fill="#e6dfe7" font-size="15">Orchestrator</text>
+
+								<!-- Orchestrator to developer -->
+								<line x1="450" y1="212" x2="450" y2="246" stroke="#483949" stroke-width="2" marker-end="url(#arrow-dark)" />
+								<text x="462" y="234" fill="#54515a" font-size="14">Assigns the build</text>
+
+								<!-- Senior developer -->
+								<rect x="300" y="250" width="300" height="72" rx="10" fill="#483949" />
+								<text x="450" y="280" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="600">Opus 5.5</text>
+								<text x="450" y="305" text-anchor="middle" fill="#e6dfe7" font-size="15">Senior developer agent</text>
+
+								<!-- Developer to reviewers -->
+								<line x1="450" y1="322" x2="450" y2="366" stroke="#483949" stroke-width="2" marker-end="url(#arrow-dark)" />
+								<text x="462" y="349" fill="#54515a" font-size="14">Self-review and tests, then review</text>
+
+								<!-- Reviewers -->
+								<rect x="60" y="370" width="780" height="160" rx="12" fill="#f5f7f8" stroke="#c9cfd3" stroke-dasharray="6 5" />
+								<text x="450" y="398" text-anchor="middle" fill="#483949" font-size="15" font-weight="600">Four reviewers · fresh context · read-only · in parallel</text>
+								<g font-size="16" fill="#483949" text-anchor="middle">
+									<rect x="80" y="418" width="170" height="90" rx="8" fill="#ffffff" stroke="#c9cfd3" />
+									<text x="165" y="460">Security</text>
+									<rect x="270" y="418" width="170" height="90" rx="8" fill="#ffffff" stroke="#c9cfd3" />
+									<text x="355" y="450">Efficiency and</text>
+									<text x="355" y="471">cleanliness</text>
+									<rect x="460" y="418" width="170" height="90" rx="8" fill="#ffffff" stroke="#c9cfd3" />
+									<text x="545" y="450">Design</text>
+									<text x="545" y="471">conformance</text>
+									<rect x="650" y="418" width="170" height="90" rx="8" fill="#ffffff" stroke="#c9cfd3" />
+									<text x="735" y="450">Correctness</text>
+									<text x="735" y="471">and tests</text>
+									<g font-size="10.5" fill="#9a97a0">
+										<text x="165" y="497">Opus 5.5</text>
+										<text x="355" y="497">Opus 5.5</text>
+										<text x="545" y="497">Opus 5.5</text>
+										<text x="735" y="497">Opus 5.5</text>
+									</g>
+								</g>
+
+								<!-- Review loop back to the developer -->
+								<path d="M60,463 H28 V286 H294" fill="none" stroke="#d9605a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow-loop)" />
+								<text fill="#d9605a" font-size="14" font-weight="600">
+									<tspan x="44" y="308">Each finding: fix,</tspan>
+									<tspan x="44" y="326">decline, or defer.</tspan>
+									<tspan x="44" y="344">Re-checked until</tspan>
+									<tspan x="44" y="362">all approve.</tspan>
+								</text>
+
+								<!-- Final checks -->
+								<rect x="650" y="250" width="210" height="72" rx="10" fill="#ffffff" stroke="#2f8273" stroke-width="2" />
+								<text x="755" y="280" text-anchor="middle" fill="#2f8273" font-size="17" font-weight="600">Final checks</text>
+								<text x="755" y="303" text-anchor="middle" fill="#54515a" font-size="13.5">Tests · browser check · docs</text>
+
+								<!-- Completion: reviewers to final checks to orchestrator to me -->
+								<line x1="755" y1="370" x2="755" y2="326" stroke="#2f8273" stroke-width="2.5" marker-end="url(#arrow-done)" />
+								<text x="767" y="352" fill="#2f8273" font-size="14" font-weight="600">All approved</text>
+								<path d="M755,250 V176 H606" fill="none" stroke="#2f8273" stroke-width="2.5" marker-end="url(#arrow-done)" />
+								<text fill="#2f8273" font-size="14" font-weight="600">
+									<tspan x="767" y="206">Orchestrator</tspan>
+									<tspan x="767" y="225">approves</tspan>
+								</text>
+								<path d="M300,176 H190 V56 H294" fill="none" stroke="#2f8273" stroke-width="2.5" marker-end="url(#arrow-done)" />
+								<text text-anchor="end" fill="#2f8273" font-size="14" font-weight="600">
+									<tspan x="178" y="110">Comes to me</tspan>
+									<tspan x="178" y="129">for final sign-off</tspan>
+								</text>
+							</svg>
+						</figure>
+						<p class="cycle-note">Designs go through their own version of this loop first: Fable 5.2 writes the design, two fresh reviewers (security and implementation) check it until they approve, and any disagreement they can't settle comes to me as a decision.</p>
+					</section>
+
+					<section class="ai-section skill-card">
+						<h3>Helping teams adopt AI</h3>
+						<p>I can help the teams I work with build the same habits, so AI speeds up their work without lowering quality or security:</p>
+						<ul class="portfolio-list">
+							<li>Project context files that tell agents the architecture, conventions, and rules.</li>
+							<li>Review gates: a plan review before code and independent reviews before merge.</li>
+							<li>Shared skills for the team's repeatable workflows.</li>
+							<li>Guidance on which models to use for which work, and how to keep token costs in check.</li>
+							<li>Clear rules on what agents may and may not do on their own.</li>
+						</ul>					</section>
+				</div>
+			</main>
+			<div id="site-footer"></div>
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.dropotron.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+		<script src="assets/js/footer.js"></script>
+	</body>
+</html>
